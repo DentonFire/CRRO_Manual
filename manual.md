@@ -25,6 +25,7 @@ Sections marked with [ACTION REQUIRED] indicate areas where the successor must t
 | 0.2 | Mar 2026 | Hunter Lott | PAT update, Vendor Reference, Annual Calendars, GitHub Pages migration |
 | 0.3 | Oct 2026 | Hunter Lott | manual.md committed as the single source and build_site.py rewritten to read it. Added 6.4 Ready to Serve content calendar, 12.5 Checkbook Maintenance, 12.2 FY 25-26 year-end status, 13.5 CRR Dashboard Slides, 9.8.1 Onboarding, 8.2 Standing Answers, and a rewritten 11.7 DFR/UAS. Frontline Report calendar replaces the three older calendars. Corrected certification, age, cost, and subscriber figures. PAT candidate names and the purge password removed from the public pages. Dash and formatting cleanup. Added full-text site search (header search box, Search page, in-page match highlighting). |
 | 0.4 | Nov 2026 | Hunter Lott | Added 9.1.1 Exam Registration Form and Public Page Updates (registration moved from NEOGOV to a yearly Smartsheet form; Careers page and FAQ updated twice a year) and 9.7.1 Conditional Offer Procedure. Rewrote 10.5 Ride-Along Program from Policy 331. Expanded 8.2 Standing Answers (no-cert path, lateral entry, volunteers, patches, event form, job posting) and corrected salary. Extra points now submitted through the Extra Points page. Added the public Answers site (10.2, 7.1, 16.2, B.1) and the Public Event Request Form rule (5.2). Explorer reply and age/residency note (11.2). |
+| 0.5 | Dec 2026 | Hunter Lott | Hiring cycle walkthrough captured from Captain Lott's December 1, 2026 dictation and checked against the Meet and Confer Agreement and Local Rules: new 9.1.2 to 9.1.8 (exam staffing and proctor team, January checklist, exam day procedure and rules, exam slideshow, on-site grading and follow-on table, overflow site, venue and parking), 9.2.1 Candidate Next Steps page (now generic, no dates), 9.2.2 Laserfiche candidate folders, 9.4.4 typical funnel and order of steps, Practice PAT detail and 9.5.8 quartermaster and uniform sizing, rewritten 9.6 interview logistics and Oral Interview Board rules, 9.7 commission list vs. eligibility list, open positions tracking, Outlook fallback for locked NEOGOV candidates, January 2027 reference values, and 9.7.2 certification and employment check. 11.2 Explorer Post 1291 rewritten (contacts, meetings, training, fees, the 2026-2027 no-lapse renewal rules, online registration settings). New 12.6 CRR Equipment and Assets. Starting salary corrected to $89,481.60 (FY 26-27 pay plan). Appendix I: removed the false "76 registered" figure, replaced "academy" with appointment, added I.5 FY 26-27 planned timeline. Pepper vendor name corrected; Converus contact added. |
 
 # **Chapter 1: Denton Fire Department Overview**
 
@@ -725,6 +726,7 @@ The CRR Officer developed and maintains a suite of web-based operational tools, 
 | Temp Check | Heat and temperature safety reference | dentonfire.github.io/Temp-Check/ |
 | Extra Points | Civil Service preference point submission (military, Denton residency, LaGrone). Builds the submission email; works with Gmail, Outlook.com, a mail app, or copy and paste. | dentonfire.github.io/Extra-Points/ |
 | Recruiting and Community Answers | Public FAQ for the recruiting and CRR inbox; linked in the out-of-office auto-reply (see 10.2) | dentonfire.github.io/Answers/ |
+| Candidate Next Steps | Generic hiring instructions for candidates who clear the follow-on score: NEOGOV application, PHS, process steps, PAT guide (see 9.2.1) | dentonfire.github.io/Hiring-Instructions/ |
 | Station 9 UAS Kit | Matrice 4T kit inventory and new-pilot reference | dentonfire.github.io/station-9-uas-kit/ |
 
 **HUB Access:** codenton.sharepoint.com/sites/DentonFire/SitePages/CRR_Resources.aspx
@@ -855,8 +857,8 @@ Key implications for the CRR Officer:
 | Element | Detail |
 |---|---|
 | Position Title | Firefighter |
-| Starting Salary | $86,028.80 annually ($28.17/hour) + certification pay |
-| Base Salary Range | Step raises to $108,014.40 base, plus education, TCFP, and EMS incentive pay (Meet and Confer Art. 11). Paramedic Pay $100/month; Medic Assignment Pay $2/hour when assigned to ride a medic. |
+| Starting Salary | $89,481.60 annually (Fire Fighter Step A: $29.30 shift hourly, $43.02 hourly) under the FY 26-27 Civil Service Fire Pay Plan, effective January 2, 2027, plus certification pay. Confirm with HR each cycle. |
+| Base Salary Range | Step raises to $112,320.00 at Step F (7 years) under the FY 26-27 pay plan, plus education, TCFP, and EMS incentive pay (Meet and Confer Art. 11). Paramedic Pay $100/month; Medic Assignment Pay $2/hour when assigned to ride a medic. |
 | Lateral Entry | None. Not offered at this time; every new firefighter enters through the entrance exam as a beginning firefighter. |
 | Age | 18 up to, but not including, 36 (Texas Local Government Code Chapter 143). Never state there is no maximum age. |
 | Driver's License | Valid Texas driver's license required |
@@ -890,7 +892,9 @@ Under the DFD Civil Service rules and Meet and Confer Agreement, eligible candid
 | Denton Residency | +1 | Proof of residence within the City of Denton (utility bill, lease, etc.). Meet and Confer Art. 4, Sec. 3(a)(3) |
 | Denton ISD High School Fire or EMT Program (LaGrone Advanced Technology Complex) | +1 | Program completion certificate plus TCFP certification (Fire Program) or Texas DSHS certification (EMT Program). Meet and Confer Art. 4, Sec. 3(a)(2) |
 
-Candidates submit documentation through the Extra Points page (dentonfire.github.io/Extra-Points/) before the date of the exam. All three categories still count. Do not tell candidates to upload the DD-214 with registration. Extra points are verified post-exam by the CRR Officer, added to raw scores, and the adjusted scores are used to generate the certified eligibility list. Send a reminder email about extra points documentation, with the Extra Points page link, to all registered candidates before exam day.
+Military credit requires at least 180 total days of active duty in the U.S. armed forces and a DD-214 showing an honorable discharge; any other discharge does not count (Meet and Confer Art. 4, Sec. 3(a)(1); Local Rules Section D.3). Points are added only to a passing score.
+
+Candidates submit documentation through the Extra Points page (dentonfire.github.io/Extra-Points/) before the date of the exam. No documentation on record before the exam means no points. All three categories still count. Do not tell candidates to upload the DD-214 with registration. Extra points are verified post-exam by the CRR Officer, added to raw scores, and the adjusted scores are used to generate the certified eligibility list. Send a reminder email about extra points documentation, with the Extra Points page link, to all registered candidates before exam day.
 
 [UPDATE ANNUALLY] The FY 26-27 POA lists only military points and says to upload the DD-214 with registration. Correct the POA wording for the next cycle: all three categories, submitted through the Extra Points page before the date of the exam.
 
@@ -904,6 +908,8 @@ When two or more candidates attain the same final score, ties are broken in the 
 1. EMT-Basic (EMT-B) certification
 1. Bachelor's degree
 1. Earliest registration date
+
+[ACTION REQUIRED] The Candidate Next Steps page (9.2.1) says the earliest PHS submission time breaks ties. This list says earliest registration date. The Meet and Confer Agreement (Art. 4, Sec. 3(a)) defers tie-breaking to the Department Hiring Guideline. Confirm which rule is current and make the page and this section match.
 
 # **Chapter 9: The Hiring Process**
 
@@ -936,19 +942,21 @@ The Civil Service Exam is a written knowledge examination administered annually.
 1. Request the new Smartsheet registration form and spreadsheet from the DFD data analyst, then send the opening wording to the web team (see 9.1.1)
 1. Distribute exam announcements via recruiting newsletter, Handshake, social media
 1. Send extra points reminder email to all registered candidates
-1. Hire OT proctor coverage for exam day
-1. Prepare slide show for exam day orientation
-1. Prepare 85+ instruction packets
+1. Build the proctor team and post the overtime (see 9.1.2)
+1. Review the exam day slideshow (see 9.1.5)
+1. Confirm the Candidate Next Steps page is current and print its QR code for the follow-on table (see 9.2.1)
+1. Run the January checklist the first day back after New Year's (see 9.1.3)
 
 ### Exam Day
 
-1. Arrive early for venue setup and registration table preparation
-1. Verify candidate identification
-1. Deliver orientation presentation (rules, prohibited items, timeline)
-1. Administer exam per FPSI protocols
+1. Arrive by about 7:45 a.m. for setup; open the doors to candidates at 8:30 a.m. (see 9.1.4)
+1. Check candidates in against the registration sheet and verify identification
+1. Run the waiting loop, then the Fire Chief's welcome and the rules (see 9.1.4 and 9.1.5)
+1. Administer the exam per FPSI protocols: 100 questions, 2 hours 30 minutes
 1. Collect all test booklets (critical: all booklets must be returned to FPSI)
-1. Generate raw score list
-1. Send follow-up instructions to candidates scoring 84+
+1. Grade on site and give each candidate the score (see 9.1.6)
+1. Send candidates at or above the follow-on score to the CRR Officer's table (see 9.1.6)
+1. Report the headcount for the venue and parking bill (see 9.1.8)
 
 ### Post-Exam
 
@@ -1008,6 +1016,99 @@ Changes to both pages go through the City web team. Send the exact wording; do n
 > [!info] **Closing wording for the FAQ answer**
 > Registration for the [Month Date, Year] exam is closed, and only registered candidates may test. The next exam is expected in January [Year + 1], with registration opening in October [Year]. To learn more and be notified when registration opens, join our recruit list: https://www.readytoserve.io/denton-fire
 
+
+### 9.1.2 Exam Day Staffing and Proctor Team
+
+**Baseline: 8 proctors.** Two administrative staff, five overtime firefighters, and the CRR Officer. In FY 25-26 two on-duty personnel from Operations also helped for part of the day, so 10 people were on site.
+
+The team is sized so that experienced proctors can be sent to an overflow site if the main room fills (see 9.1.7). The Local Rules allow the Director of Civil Service or designee to select a reasonable number of City or State employees to help administer, proctor, and grade the entrance exam (Local Rules Section D.7).
+
+**Overtime selection.** Standard overtime is posted for the whole department to bid, and the member with the fewest overtime hours usually gets it. For the entrance exam, the Chief has allowed the CRR Officer to pick the team, because proctors need prior exam experience. [ACTION REQUIRED] Get that approval in writing each cycle.
+
+**People who have proctored before** (start here when building the team):
+
+| Group | Names |
+|---|---|
+| Administrative staff | Jamie Fisher, Stacey Fruge, Rita Cooks |
+| Firefighters | Craig Bentley, John Jones, Jeb Miller, Davis Byrd, Greg Fisher, Andrew Jubera, Matt Roberts |
+
+Two administrative staff run check-in and on-site grading. One of them has been the Fire Administration Manager.
+
+### 9.1.3 January Checklist (First Day Back After New Year's)
+
+The exam falls on the second Saturday of January (FY 26-27: Saturday, January 9, 2027). January 1 is a holiday, so run this list the first working day after it.
+
+1. Confirm every proctor is still good with the date, time, and overtime.
+2. Order lunch for the team, but only after the final staff count is known.
+3. Count Scantrons and pencils; one of each per candidate plus spares.
+4. Reconfirm the primary venue: date, room, tables, mic and PA, screens, and internet.
+5. Confirm the overflow venue and name at least two proctors who would go there (see 9.1.7). Denton Bible Church has offered space at no charge in past years.
+6. Review the exam day slideshow and update the date and time (see 9.1.5).
+7. Copy the slideshow to two thumb drives: one for the main site and one for a possible overflow crew.
+8. Confirm the Candidate Next Steps page and its QR code are ready for the follow-on table (see 9.2.1).
+
+### 9.1.4 Exam Day Procedure
+
+**Arrival.** Staff arrive by about 7:45 a.m. to turn on lights, start the slideshow, and set out tables (the venue usually provides them). Candidates are let in at 8:30 a.m.; the venue bills by the time candidates start arriving. The exam starts at 10:00 a.m. No one is admitted after the time on the POA (Local Rules Section D.2).
+
+**Check-in.** The two administrative staff check each candidate against the registration sheet (see 9.1.1). No registration by the deadline means no exam. At check-in each candidate receives a Scantron, one pencil, and a test booklet, then finds a seat. Before the start, proctors may answer general questions.
+
+**Rules (read aloud and shown on screen):**
+
+- 100 questions, 2 hours 30 minutes.
+- No hats or caps, cell phones, bags, purses, backpacks, or scratch paper.
+- Do not open the test booklet until the clock starts.
+- Use the restroom before the exam. During the exam, raise a hand; a proctor escorts the candidate.
+- Cheating, or any attempt at it, voids the exam. The test administrator removes the candidate and reports it to the Director of Civil Service (Local Rules Section D.6).
+
+**Fire Chief's welcome.** The Fire Chief gives a short welcome and encouragement before the start. The venue normally provides a mic and PA. If it does not, bring DFD's (see 12.6).
+
+**Start sequence.**
+
+1. Tell candidates to write their name and the date on the Scantron, then put pencils down. Booklets stay closed.
+2. On the presenter screen, right-click the waiting loop and choose Custom Show, then Custom Show 2. Slide 14 and the 2 hour 30 minute countdown come up.
+3. If an overflow site is running, get the overflow lead on the phone or radio and count down together: "Five, four, three, two, one, play."
+4. Start the countdown. A 10:00 a.m. start ends at 12:30 p.m.
+
+### 9.1.5 Exam Day Slideshow
+
+**Location:** S drive > Fire > Community Risk Reduction > Hiring > [exam year] folder. Each cycle, review the deck and fix the date and time. Do not rebuild it.
+
+**Structure:** 14 slides. Slides 1 to 13 loop while candidates wait. Slide 14 holds an embedded 2 hour 30 minute YouTube countdown video, so the venue needs working internet. [ACTION REQUIRED] Keep a downloaded countdown file on both thumb drives in case the venue internet fails.
+
+**Settings:**
+
+1. Transitions tab: select slides 1 to 13. Under Advance Slide, check After and set it to 5 seconds. Leave On Mouse Click unchecked. No sound. Duration 2 seconds (it has no visible effect with a plain cut). Click Apply to All.
+2. Then select slide 14 alone and set it to advance On Mouse Click.
+3. Slide Show tab > Custom Slide Show: Custom Show 1 holds slides 1 to 13 (the waiting loop) and Custom Show 2 starts at slide 14 (the exam).
+4. Display: presenter view on the laptop, and the slide view on the candidate projectors. In FY 25-26 there were three screens: the presenter screen and two candidate screens.
+5. To start the exam, right-click during the loop and choose Custom Show 2. Do a full dry run before exam day.
+
+[ACTION REQUIRED] Confirm on the dry run whether the waiting loop starts at 8:00 or 8:30 a.m.
+
+### 9.1.6 On-Site Grading and the Follow-On Table
+
+- Administrative staff grade each test on site as candidates finish. Extra points are already in the registration sheet, so the score each candidate receives includes them.
+- Candidates scoring 85 or above go to the CRR Officer's table for follow-on instructions. There they scan the QR code for the Candidate Next Steps page (9.2.1): the NEOGOV profile and the PHS link.
+- [ACTION REQUIRED] Settle three points and use one number everywhere: whether 85 is the raw or the adjusted score; whether the table serves everyone at 85 or above or only the top 100; and the 84+ wording still used in 6.4 and elsewhere. The passing score is 70 (Meet and Confer Art. 4, Sec. 3(a)).
+- **Optional grip test.** The CRR Officer has tested grip strength for some follow-on candidates to see whether it predicts PAT failure. There is one year of data and no conclusion yet. Record scores alongside the PAT spreadsheet if the test is run.
+
+After the exam, everyone who passed is ranked on the Commission List: written score plus applicable military points, highest to lowest (Meet and Confer Art. 4, Sec. 3(b)). The Commission List is not the eligibility list (see 9.7).
+
+### 9.1.7 Overflow Site Contingency (Never Used to Date)
+
+If the main room overflows, a second site runs the same exam with at least two experienced proctors.
+
+- The overflow lead takes the second thumb drive and follows an exam day cheat sheet. [ACTION REQUIRED] The cheat sheet does not exist yet; build it as a short GitHub page (setup steps, slideshow steps, start sequence).
+- Both sites start at the same moment, coordinated by phone or radio using the start sequence in 9.1.4.
+- [ACTION REQUIRED] Confirm the legal basis for the same-time start in Texas Local Government Code Chapter 143 before citing it.
+
+### 9.1.8 Venue, Procurement, and Parking
+
+- **Venue.** UNT's University Gateway Center hosted the FY 25-26 exam for $1,742.50 on a P-Card, the largest single recruiting expense that year (see 12.5).
+- **Procurement.** Almost all venue procurements need three quotes and a HUB (historically underutilized business) check. [ACTION REQUIRED] Confirm the HUB check steps with Purchasing.
+- **Parking.** Staff track everyone who attends. After the exam, report the headcount to the UNT Gateway Center and parking coordinator so the final bill covers the venue plus all parking permits. [ACTION REQUIRED] Record the coordinator's full name and email (first name Courtney), who takes the count, and the deadline for reporting it.
+
 ## 9.2 Step 2: Personal History Statement (PHS)
 
 Candidates who meet the score threshold receive the Personal History Statement packet. The PHS is a comprehensive background documentation package that candidates must complete and return by a firm deadline. The PHS form is hosted on Laserfiche:
@@ -1017,7 +1118,7 @@ Candidates who meet the score threshold receive the Personal History Statement p
 ### PHS Administration
 
 1. Send PHS form link and instructions to all qualifying candidates via NEOGOV/email
-1. Set a firm deadline for PHS submission (typically 2-3 weeks after exam results)
+1. Set the deadline: Personal History Statements are due at 5:00 p.m. on the Friday two weeks after the exam date (FY 26-27: Friday, January 22, 2027). Candidates who do not return the forms on time become ineligible (Local Rules Section D.8)
 1. Process returned PHS packets in NEOGOV as they arrive
 1. Track submission status and follow up with candidates who have not returned packets
 1. Forward completed PHS packets to background investigators
@@ -1028,6 +1129,38 @@ Candidates who meet the score threshold receive the Personal History Statement p
 - No changes may be made to a PHS packet once it is accepted, either by the applicant or an agent of the Department
 - Packets determined to be incomplete or containing obvious disqualifiers are forwarded to Assistant Chiefs for DQ documentation
 - Candidates who fail to submit a PHS by the deadline are disqualified (Section 2, C.IV of the Hiring Guidelines)
+
+
+### 9.2.1 Candidate Next Steps Page
+
+**URL:** https://dentonfire.github.io/Hiring-Instructions/ (repository DentonFire/hiring-instructions, one file, `index.html`)
+
+Every candidate who clears the follow-on score gets this page: by QR code at the exam day table and by link in the results email, along with the Full Instructions DOCX hosted on Constant Contact.
+
+**The page is generic.** It has no years, dates, or score cutoff, so it serves every cycle without edits. Every date (PHS deadline, Practice PAT, PAT, interviews) reaches candidates by email from the Recruiter. The start date reaches them in the conditional offer letter. The January 2026 version kept stale dates live into the 2027 registration window; a page with no dates cannot go stale.
+
+The page covers communication rules (read every email; reply to the Recruiter, never to info@governmentjobs.com or the City Jobs inbox; answer every survey; report changes), Step 1 (NEOGOV application to the Fire Fighter- Recruit posting), Step 2 (the PHS and its required attachments), the process steps through appointment, the conditional offer certification requirement, and the PAT guide.
+
+**Before each results email (5 minutes):**
+
+1. Open the live page and confirm it loads.
+2. Confirm "Go to Application" opens the current Fire Fighter- Recruit posting; the posting ID changes when the posting is replaced.
+3. Open the Full Instructions DOCX. If it carries dates or a score, remove them or replace the file and update both links on the page.
+4. Put every cycle date in the emails themselves.
+5. If the Recruiter changes, update the name, email, and phone on the page.
+
+### 9.2.2 Laserfiche Candidate Folders
+
+Submitted PHS forms land in a Laserfiche repository folder. Administrative staff (Stacy Fruge) move them into a folder for the exam year (for example, 2027) and create one folder per candidate named "Last name, First name." Each candidate folder holds:
+
+- Scantron
+- PHS
+- Driver's license
+- Certifications (TCFP, DSHS) or school enrollment with school name and estimated completion
+- Profile photo (the PHS photo field shows a sample)
+- Other documents
+
+Investigators work from these folders. The CRR Officer does not edit Laserfiche directly.
 
 ## 9.3 Step 3: Credibility Assessment (VerifEYE)
 
@@ -1207,6 +1340,8 @@ Background investigations are conducted by assigned investigators (typically Cap
 - Captain Jeb Miller
 - Captain Ward Morton
 
+For FY 26-27 the same three are expected, possibly with Davis Byrd. [ACTION REQUIRED] Confirm the team. Investigators can start the first day after the exam.
+
 Stacy Fruge provides administrative support for file organization in Laserfiche.
 
 ### 9.4.2 Investigation Process
@@ -1225,6 +1360,16 @@ Stacy Fruge provides administrative support for file organization in Laserfiche.
 As candidates complete their VerifEYE exam, the CRR Officer moves them to the "PAT" stage in the NEOGOV workflow. This is an internal tracking action only. Candidates are not notified they are advancing until the investigators confirm all final investigations are complete. This prevents a situation where a candidate is told they passed and later gets disqualified based on investigation findings.
 
 If an investigator DQs a candidate during the investigation, the investigator (or the CRR Officer at their direction) moves that candidate to the "Disqualification Letter" stage in NEOGOV. The CRR Officer then generates the appropriate DQ letter.
+
+
+### 9.4.4 Typical Funnel and Order of Steps
+
+- About the top 100 on the Commission List go to background. DFD usually goes a little below the 85 follow-on score to reach 100. Every candidate needs a complete background packet.
+- About a fourth of those, roughly 25, end up eligible for interviews. That is an average, not a rule.
+- **NEOGOV.** Candidates create a NEOGOV profile and apply. HR approves them into a pool, the CRR Officer moves them into DFD's requisition, and moving them to PHS tells the investigators to begin.
+- **After background,** investigators move candidates to the Polygraph (VerifEYE) step, and the CRR Officer sends the Pre-Test Questionnaire (a fillable PDF on the SharePoint HUB).
+- [ACTION REQUIRED] That order (background first, then VerifEYE) and who moves candidates in NEOGOV differ from 9.3.5 and 9.4.3, which describe VerifEYE alongside or before background, with the CRR Officer moving candidates. Confirm the current practice and correct the other sections to match.
+- [ACTION REQUIRED] Record the name and access steps for the City's nationwide background search, used for candidates who lived outside Texas.
 
 ## 9.5 Step 4: Physical Ability Test (PAT)
 
@@ -1275,7 +1420,14 @@ The following positions should be staffed during the Official PAT. The Instructo
 
 ### 9.5.3 Practice PAT
 
-A Practice PAT is held approximately one month before the Official PAT to familiarize candidates with the course layout, events, and pacing. This is not a scored event; it is a preparation opportunity.
+A Practice PAT familiarizes candidates with the course layout, events, and pacing. It is not a scored event. FY 25-26 held it about three weeks before the official PAT; FY 26-27 sets it the Saturday after the exam (January 16, 2027), two weeks before the official PAT (January 30, 2027).
+
+- **Who may come:** any candidate not yet disqualified.
+- **Format:** informal and untimed. Every station is shown and candidates may try each one as often as they like. The CRR Officer coaches technique, and candidates help set up and take down.
+- **Staffing:** the CRR Officer alone, with on-duty crews as available.
+- **Preparation video:** send the PAT video link with the notice when one is available. [ACTION REQUIRED] Record the link.
+
+**Official PAT invitations** go only to candidates who passed background. The Meet and Confer Agreement sends up to 30 of the highest-ranked candidates on the Commission List who passed background. If fewer than three pass background and the PAT, the next 15 go (Art. 4, Sec. 4(b)). After the invitations go out, send a Ready to Serve newsletter about the PAT.
 
 **FY 25-26 Practice PAT:** Held approximately late January/early February 2026. Originally scheduled for January 31 but rescheduled to February 7 due to ice/sub-freezing conditions at the Station 7 training facility. Staffed with CRR Officer and on-duty crews only (no OT due to budget).
 
@@ -1333,7 +1485,16 @@ Results listed by Civil Service Test Rank. Event 1 limit: 4:00. Events 2-6 limit
 | 65 | 2:55 | 4:13 | FAIL | n/a |
 | 66 | 2:58 | n/a | Pass | ✓ |
 
-**Pass Rate:** 82.5% (33 of 40 total; 84.6% of the 39 who tested). The top 20 passing candidates by test rank advance to the FINAL eligibility list for panel interviews. Demographic data (EMS cert, Fire cert, Race/Ethnicity, Gender) is recorded on the FINAL tab of the PAT tracking spreadsheet.
+**Pass Rate:** 82.5% (33 of 40 total; 84.6% of the 39 who tested). The top 20 passing candidates by test rank advanced to panel interviews (recorded on the FINAL tab; this is the interview list, not the eligibility list, which is set after interviews per 9.7). Demographic data (EMS cert, Fire cert, Race/Ethnicity, Gender) is recorded on the FINAL tab of the PAT tracking spreadsheet.
+
+
+**Official PAT day kit:** the score sheet template, a handful of pens, clipboards, and timers. Judges and proctors may also time with their phones. The traveling PAT kit is kept on the PAT trailer at Station 7 (see 12.6).
+
+**Score sheet columns:** first name, last name, current certifications, attended Practice PAT, Event 1 time, Events 2 to 6 time, result.
+
+**Helpers:** start with the exam day proctor list (9.1.2), plus interview panel members who want to help. Extra helpers are invited as a margin; they are not required.
+
+**Results:** results go out as a shared Google Sheet. [ACTION REQUIRED] Record how the sheet is built and shared.
 
 ### 9.5.5 PAT Equipment & Budget
 
@@ -1366,18 +1527,39 @@ FY 25-26 PAT Equipment Purchases:
 - Civil Service Test Registration File: 2026_DFD_Civil_Service_Test_Registration_FINAL.xlsx
 - DFD Hiring Guidelines (Rev. 10/20/2021)
 
+
+### 9.5.8 Quartermaster and Uniform Sizing
+
+Once PAT results are in and the chiefs decide how many candidates to interview, send the interview list and interview days to the quartermaster. After both interviews, candidates go to the annex by Station 4 (2116 E. Sherman Dr.) for uniform sizing. [ACTION REQUIRED] Record the quartermaster's name and the annex address.
+
 ## 9.6 Step 5: Panel Interviews
 
-Candidates who pass the PAT advance to panel interviews conducted by Chief-level officers. The CRR Officer coordinates:
+Candidates who pass the PAT sit two interviews on the same day: the Oral Interview Board and the Chief's Interview. Interviews run over two days, sometimes three, in 45-minute slots. The CRR Officer sets the days with Chief Hedges and the panel.
 
-- Interview scheduling with interview panel members and candidates
-- Interview room setup and logistics
-- Interview process development (coordinated with Chief Skipper)
-- Score compilation and ranking
+### 9.6.1 Rules (Meet and Confer Art. 4, Secs. 5 to 7)
 
-Before interviews, the CRR Officer provides each panel member with the candidate's PHS packet (with the investigator's report attached on top) from the secure cabinet.
+- **Oral Interview Board:** four members and four alternates. Three of each are DFD firefighters and one of each is a Denton citizen chosen by the Fire Chief. Each member scores 0 to 100, and the four scores are averaged.
+- **Chief's Interview:** the Fire Chief scores 0 to 100, with input from any Assistant or Battalion Chiefs who attend.
+- **Passing:** a candidate below 70 on either interview is disqualified from this hiring process.
+- **Final score:** Oral Board average × 70% + Chief's score × 30%. The eligibility list lasts one year from the written exam unless exhausted.
+- **Practice to reconcile:** recently 5 to 7 panelists have sat in. The citizen member's score always counts, the firefighter scores that count are drawn from a hat, and a panelist must attend all days. [ACTION REQUIRED] Confirm this matches Section 5 (three firefighters and one citizen, averaged over four) and record the draw procedure.
 
-**Scoring weight:** Oral Panel 70%, Chief's Interview 30%, per the Meet and Confer Agreement, Article 4, Section 7. Candidates sit both interviews the same day.
+### 9.6.2 Schedule and Materials
+
+1. **Schedule:** a shared Google Sheet. Candidates enter their name and phone number on a slot. [ACTION REQUIRED] Add the sheet link.
+2. When times lock, share the schedule with admin staff and the chiefs.
+3. **Packets:** the chiefs get the full digital packet on iPads (see 12.6), including the "baseball card" (photo, relevant job history, certifications or school status). Panelists get the baseball card. [ACTION REQUIRED] Confirm whether the printed PHS packet with the investigator's report still goes to the chiefs from the secure cabinet (9.4.2).
+4. **Questions:** print the interview questions front and back (2 pages, no staple), one set per candidate per panelist; for example, 10 candidates × 6 panelists = 60 copies. The chiefs print their own. [ACTION REQUIRED] Add the questions document link.
+5. **Grading workbook:** the existing Excel grading file is reused; add only the candidate names each cycle. [ACTION REQUIRED] Add the file location.
+6. **Meals:** breakfast and lunch each day for admin helpers, panelists, and chiefs. Set the menu with admin staff and Chief Hedges.
+
+### 9.6.3 Interview Day for Candidates
+
+- Park on Hickory and enter by the firefighter museum door at Central Station, 332 E. Hickory St.
+- On arrival, text the Recruiter, then wait in the car until texted to come in. The Recruiter tells the panel which candidate is next.
+- Arrive early, because interviews can run ahead of schedule.
+- After both interviews, go to uniform sizing (9.5.8).
+- Candidates are told they will hear where they placed after all scores are calculated.
 
 **FY 25-26 reference:** Interviews held March 25-26, 2026. 13 of the 20 interview candidates passed.
 
@@ -1386,10 +1568,16 @@ Before interviews, the CRR Officer provides each panel member with the candidate
 Candidates selected through the interview process receive a Conditional Letter of Employment contingent on successful completion of:
 
 - Medical examination: Concentra (~$798 per candidate in FY 25-26). Account: 320100.7726 (Physicals/Psych)
-- Psychological evaluation: Pepper & Associates (~$230 per candidate in FY 25-26). Account: 320100.7726
+- Psychological evaluation: Pepper Psychological Services (~$230 per candidate in FY 25-26). Account: 320100.7726
 - Verification of required certifications
 
-The CRR Officer generates conditional letters, coordinates medical and psych exam scheduling with vendors, and tracks completion status.
+The CRR Officer generates conditional letters, notifies the medical and psych vendors, and tracks completion. The candidates schedule their own appointments with the vendor contacts (Appendix G.4 and G.5).
+
+**Two lists, two names.** The **Commission List** is everyone who passed the written exam, ranked by score plus military points. The **eligibility list** is set after interviews from final overall scores, and appointments are made from it in rank order (Meet and Confer Art. 4, Secs. 3(b) and 7). [ACTION REQUIRED] Confirm the notarization and public posting steps for the list sent to the Civil Service Commission, which is usually sent with a department email.
+
+**Hard gate:** to receive a conditional letter, a candidate must hold the required certifications (TCFP Firefighter plus DSHS EMT-Basic or Paramedic, or a DSHS Paramedic license per the posting). A candidate can make the eligibility list and still be unhireable if not certified when letters go out.
+
+**Open positions.** Keep a running list of open positions from retirements, separations, and resignations. DFD often waits until there are four or more vacancies. The Chief forecasts and decides the number to hire. With the number and the hire date, the CRR Officer builds the letters. Hiring is flexible, usually April or May, and depends on Training's availability for indoctrination.
 
 Candidates who fail the psychological assessment have the right to appeal under TLGC Chapter 143.022(c) by requesting a board of three psychologists (candidate pays). The board's decision is final.
 
@@ -1407,7 +1595,8 @@ Each selected candidate gets two things on the same day:
 - File name format: `Last__First.pdf`.
 - Fields that change per cycle: letter date, candidate full name and mailing address (from the NEOGOV application, Contact Information), salutation, start date and time, hourly rate, annualized rate.
 - Standard conditions in the letter: drug screen, medical physical, psychological evaluation, and I-9 documentation, plus the at-will language and the CRR Officer's office line for questions.
-- [UPDATE ANNUALLY] May 2026 reference values: letters dated May 1, 2026; start Monday, June 8, 2026 at 8:00 a.m.; $28.17/hour, annualized at $86,028.80. Confirm the current rate with HR before each cycle.
+- [UPDATE ANNUALLY] Current reference values: start Monday, January 4, 2027 at 8:00 a.m.; $29.30/hour, annualized at $89,481.60 (FY 26-27 pay plan). History: May 2026 letters dated May 1, 2026; start June 8, 2026; $28.17/hour, $86,028.80. Confirm the current rate with HR before each cycle.
+- Letters are built from the files on the S drive. [ACTION REQUIRED] Record the folder path.
 
 **Step 2: Move each candidate in NEOGOV and send the notice**
 
@@ -1418,6 +1607,8 @@ Requisition: Fire Fighter- Recruit. Hire Workflow steps, in order: Referred, Rev
 1. Send the notice using the template **"Conditional Job Offer- Fire."** Notices go out from info@governmentjobs.com.
 1. Attach that candidate's PDF and only that candidate's PDF.
 1. Do one candidate at a time and check the attachment name against the recipient before sending.
+
+**If NEOGOV shows the candidates as "locked"** (only HR can unlock them), send the conditional notice from Outlook instead: one draft per candidate, to the email on file in NEOGOV, with the same wording as the "Conditional Job Offer- Fire" notice and that candidate's letter attached. Ask HR to unlock the candidates so NEOGOV can be brought current. December 2026 used this fallback.
 
 > [!danger] **Lesson learned (May 2026)**
 > One candidate received another candidate's letter and replied to the Jobs/HR address with the other candidate copied. A mismatched attachment exposes another candidate's name, address, and pay. Matching file to recipient is the most important check in this step. Also remind candidates to reply to the CRR Officer directly, not to the Jobs address.
@@ -1437,9 +1628,36 @@ Billing: both are charged to 320100.7726 (Physicals/Psych). Concentra invoices g
 
 **Step 4: Track to clearance**
 
-- Log each candidate's acceptance reply.
+- Candidates accept in writing by replying to the email. Log each acceptance.
 - Track medical and psych completion and clearance reports.
 - When everyone is cleared, move to Preboarding and then Appointment Letter (Section 9.8).
+
+
+### 9.7.2 Certification and Employment Check Before the Conditional Offer
+
+Run this for every selected candidate twice: before the Chief signs the conditional letters, and again the week of the appointment letter.
+
+**TCFP (fire certification and fire department employment)**
+
+1. Go to https://www.tcfp.texas.gov/services/search-individual-department.
+2. Search by last name, then open the record whose middle name or initial matches NEOGOV.
+3. Record Basic Structure Firefighter issue and renewal dates; Courage to Be Safe, Traffic Incident Management, and Cancer Awareness dates; current employment (employer, start date, full or part time); and previous employment (employer, start and end dates).
+
+**DSHS (EMT or Paramedic license)**
+
+1. Go to https://vo.ras.dshs.state.tx.us/datamart/selSearchTypeTXRAS.do?from=loginPage, then License Search, then Search by Name.
+2. The search requires a reCAPTCHA checkbox that a person must click.
+3. Confirm the city on the mailing address matches the candidate. Record the license number, type, status (must be Current/Active), expiration, and any EMS employer listed.
+
+| Finding | Action |
+|---|---|
+| Certification missing, expired, or not Current/Active | No conditional offer until it shows current. |
+| Currently employed full time at another department | Confirm the candidate will resign and give notice in time for the start date. |
+| Short stint at another department (months, not years) | Ask why it ended before the appointment letter. Compare with the PHS and the Pre-Test Questionnaire (Section 3, Termination). An undisclosed termination or resignation in lieu is a Hiring Guidelines 11.A issue. |
+| Employment not listed on the PHS | Compare and ask. |
+| Name differs from NEOGOV | Confirm identity before relying on the record. |
+
+**December 2026 reference:** all four selected candidates held current TCFP Basic Structure Firefighter and DSHS EMT-Basic. The check found one candidate employed full time at another department and one with a three-month stint elsewhere. Neither had shown up anywhere else in the process.
 
 ## 9.8 Step 7: Appointment Letter
 
@@ -1452,6 +1670,7 @@ In Q1 FY 25-26, 6 firefighters were processed through this complete hiring pipel
 - **New Employee Orientation:** FY 25-26 NEO was June 15, 2026 at 601 E. Hickory St., Suite B.
 - **NEOGOV access:** after the Appointment Letter, give BC Luke Ridinger (Training) NEOGOV access so he can build out the employee accounts.
 - **Phoenix G2 Mobile:** BC Tim Ryan sets this up for each new hire. He needs the hire's phone and carrier.
+- **HR steps:** HR has its own steps each new hire must complete. Jessica Miller (HR) has helped, and Kevina Pollion, Talent Acquisition Partner in HR, has offered to help with the hiring process. [ACTION REQUIRED] Record the HR program name and confirm the spelling of Ms. Pollion's name.
 
 ## 9.9 Disqualification Process
 
@@ -1600,13 +1819,126 @@ The Citizens Fire Academy is a multi-week educational program for community memb
 
 ## 11.2 Explorer Post 1291
 
-Fire Explorer Post 1291 serves youth ages 14 to 20 through Scouting America (formerly Scouting America) Exploring. Captain Kevin Tye is the post advisor. Instructor registration was renewed in Q1 FY 25-26 ($66.95 per instructor), and the 26/27 open house was held at Station 7 on August 24, 2026.
+Fire Explorer Post 1291 is Denton Fire Department's career Exploring post, run through Scouting America's worksite-based career program. Youth learn the fire service hands-on from DFD members. They are not trained to certification and do not work emergency scenes.
 
-- Renewal requires at least five registered Explorers.
-- Every adult instructor needs current registration and safety training.
-- Route interested youth to joinexploring.org, then select Post 1291. In replies, give the link and ask whether they have filled out the application yet; copy Captain Tye when a family needs the next meeting date.
-- Homeschool students apply the same way as everyone else.
-- [ACTION REQUIRED] The City Programs Offered page says ages 14 to 19 and Denton County residents; this manual says 14 to 20. Confirm age and residency with Captain Tye before promising out-of-county families a spot.
+### 11.2.1 Post Facts
+
+| Item | Detail |
+|---|---|
+| Council and district | Longhorn Council (850 Cannon Drive, Hurst, 817-231-8500), Frontier Trails District |
+| Chartered organization | Denton Fire Department |
+| Post Advisor | Captain Kevin Tye, kevin.tye@cityofdenton.com, (940) 349-8105 |
+| Meetings | 1st and 3rd Mondays of each month, 5:00 to 7:00 p.m., Station 7, 4201 Vintage Blvd. Meetings usually start with PT; Explorers dress to work out or bring a change of clothes. |
+| Cost to Explorers | No unit dues. Families pay only the Scouting America Exploring registration fee, which covers national membership and accident insurance. |
+| Youth eligibility | National rule: age 14 with 8th grade completed, or 15 through 20. [ACTION REQUIRED] The City Programs Offered page says 14 to 19 and Denton County residents. Confirm with Captain Tye and make the page and this manual match. |
+| Charter term | Calendar year (Jan 1 to Dec 31, 2026). Moves to the national February cycle after the 2026 renewal. |
+
+### 11.2.2 Required Leadership Positions
+
+The renewal will not validate until these positions are filled with registered adults (as shown in Organization Manager, December 2026):
+
+| Position | Required | Notes |
+|---|---|---|
+| Executive Officer | 1 | Head of the chartered organization. |
+| Post Committee Chair | 1 | |
+| Post Committee Member | 2 or more | The chair does not count toward this number. |
+| Explorer Post Advisor | 1 | Captain Tye. |
+
+The CRR Officer is the administrative owner: renewal, fees, training compliance, online registration settings, open house promotion, and routing inquiries.
+
+### 11.2.3 Contacts
+
+| Contact | Role | Phone | Email |
+|---|---|---|---|
+| Captain Kevin Tye | Post Advisor | (940) 349-8105 | kevin.tye@cityofdenton.com |
+| Max Duvall | District Executive, Frontier Trails; sends renewal notices | 817-231-8571 | maxwell.duvall@scouting.org |
+| Stacy Cummings | Longhorn Council Membership Registrar | 817-231-8567 | stacy.cummings@scouting.org |
+| Exploring tech support | my.Scouting and training login problems | 972-580-2489 | |
+
+The District Executive's renewal notice also names a volunteer contact for renewal help. His contact information is in the CRR Officer's Exploring mail folder.
+
+### 11.2.4 Required Adult Training
+
+| Training | Who | Frequency |
+|---|---|---|
+| Safeguarding Youth Training (Exploring Youth Protection) | Every registered adult | Every year. Adults cannot be renewed with it expired. |
+| Exploring Advisor position-specific training | Advisor and Associate Advisors | Once |
+| Committee position-specific training | Committee Chair and members | Once |
+| Hazardous Weather | Advisors | Once |
+| Adult application with background check disclosure (form 524-501) | New adults | At joining |
+
+All training is at my.scouting.org (My Dashboard, then My Training). Explorers are exempt from the six-month civilian ride-along limit but follow the rest of Policy 331, including HIPAA training (see 10.5).
+
+### 11.2.5 Youth Requirements
+
+1. Apply at joinexploring.org and select Post 1291; pay the registration fee at signup. A parent or guardian signs for anyone under 18. Homeschool students apply the same way.
+2. Complete the Annual Health and Medical Record Parts A and B before the first meeting (Part C, a physical, is also needed for activities of 72 hours or more).
+3. Activities follow the Exploring Safety First guidelines: no emergency scene work, apparatus riding only in enclosed belted seats, and live fire or aerial work only at an official training facility.
+
+### 11.2.6 Fees (Longhorn Council, checked December 2026)
+
+| Fee | Amount |
+|---|---|
+| National Exploring fee (youth and adults) | $50 per year |
+| Longhorn Council insurance/program fee | $38 per year (effective December 1, 2025) |
+| Unit renewal fee | $100 per year |
+| Scout Life magazine | $15, optional; decline it |
+
+FY 25-26 paid $66.95 per instructor. During the move to February, renewals may be prorated, so record the amount my.Scouting shows at checkout. [ACTION REQUIRED] Confirm the budget account used for adult and unit fees.
+
+### 11.2.7 Annual Renewal
+
+**2026-2027 rule changes (Scouting America):**
+
+- **The lapse period is gone.** December 2026 expirations and later have no grace period. A unit or member not renewed by the expiration date drops off that day.
+- All units and members move to a common February renewal date. The first common date is February 2028.
+- 2026-2027 is the last season with separate unit and member renewals.
+
+**Before renewing:**
+
+1. In Organization Manager > Roster, confirm every adult's Safeguarding Youth Training is current and at least five youth are registered.
+2. Fill every required position (11.2.2) in Position Manager. Changes post overnight, so revalidate the next day.
+3. Get the annual charter agreement signed by the head of the chartered organization. It is required and is not part of the online process. File it with the council and keep a copy on the HUB.
+
+**Unit renewal** (Organization Manager > Unit Renewal):
+
+1. Validate the information.
+2. Review it and make any changes.
+3. Type your name in the approval field.
+4. Unit Pin Review.
+5. Pay and submit.
+
+**Members** renew on their own anniversary dates, either through Roster or from the notice icon in my.Scouting.
+
+**Finish by mid-December.** With no lapse period, a missed renewal means losing the post.
+
+### 11.2.8 Online Registration Settings
+
+Organization Manager > Settings > Email Settings:
+
+- **Include Fees/Fee Explanations:** checked.
+- **Fee Amount:** 0.
+- **Fee explanation:** "Post 1291 does not charge unit dues. The only cost is the Scouting America Exploring registration fee you pay when you sign up online. That fee covers your national membership and your accident insurance for Explorer activities."
+- **Welcome Emails:** checked. The welcome email gives the meeting schedule and location, the PT note, the health form link (https://www.scouting.org/health-and-safety/ahmr/), and Captain Tye's contact information.
+
+Update the welcome email whenever the meeting schedule, location, or Advisor changes.
+
+### 11.2.9 Routing Inquiries
+
+- **Interested youth:** send joinexploring.org (Post 1291) and the meeting schedule. Explain there are no dues, only the registration fee. Ask whether they have applied, and copy Captain Tye when a family wants to visit.
+- **Explorers asking about hiring:** post membership gives no preference in the Civil Service process. Point them to the recruit list, and to the exam once they turn 18.
+
+### 11.2.10 Links
+
+| Resource | URL |
+|---|---|
+| Apply to Post 1291 | https://joinexploring.org/list/?zip=76201&program%5B%5D=post |
+| my.Scouting | https://my.scouting.org |
+| Unit and membership renewal | https://www.scouting.org/resources/unit-and-membership-renewal/ |
+| Longhorn Council renewal and fees | https://www.longhorncouncil.org/charter-renewal |
+| Exploring training and safety | https://www.exploring.org/training-safety/ |
+| Annual Health and Medical Record | https://www.scouting.org/health-and-safety/ahmr/ |
+| Adult application, form 524-501 | https://filestore.scouting.org/filestore/pdf/524-501.pdf |
 
 ## 11.3 Clown Program
 
@@ -1821,6 +2153,25 @@ The fiscal year closes September 30 and unspent allocation does not carry over. 
 - Raise two items with Lindsey in the FY 26-27 budget conversation. 7726 is allocated $4,650 against a documented need of $16,500 in physicals and $4,300 in psychological evaluations. 6508 reached 97% by August in FY 25-26.
 - Food and supplies move from 7764 to new object code 6307 in FY 26-27. Add a 6307 tab to next year's checkbook.
 - The October 2026 accrual pairs (September 2026 P-Card batch) belong to FY 25-26. Exclude both halves of each pair from the FY 26-27 register.
+
+
+## 12.6 CRR Equipment and Assets
+
+The CRR Officer is responsible for the following equipment. Many items carry AirTags.
+
+| Item | Use | Location / Notes |
+|---|---|---|
+| Speaker and Bluetooth microphones | Retirements and special events at stations | |
+| PA system | Exam day (when a venue lacks one), events | |
+| Suburban | CRR vehicle | |
+| Branded tablecloth | Recruiting and public education tables | |
+| CRR closet | Event handouts and public education stock | |
+| PAT trailer | Traveling PAT kit (see 9.5) | Station 7 |
+| iPhone and laptop | CRR Officer work devices | |
+| iPads (older) | Digital packets for the interview chiefs (see 9.6.2) | |
+| Extinguisher training gear | Public education | |
+
+[ACTION REQUIRED] Add the iPad count, laptop details, who owns the AirTags, and values, then review this list each September with the year-end budget.
 
 # **Chapter 13: Weekly Reporting**
 
@@ -2248,6 +2599,7 @@ Organization: github.com/dentonfire
 | After-the-Fire | dentonfire.github.io/After-the-Fire/ | index.html |
 | Extra-Points | dentonfire.github.io/Extra-Points/ | index.html |
 | Answers | dentonfire.github.io/Answers/ | index.html |
+| hiring-instructions | dentonfire.github.io/Hiring-Instructions/ | index.html |
 
 ### Deployment Process
 
@@ -2487,7 +2839,7 @@ The following vendors support CRR and Recruitment operations:
 | FPSI | Fire & Police Selection, Inc. | Civil Service Exam | Annual contract cycle |
 | VerifEYE | Remote polygraph | Candidate polygraphs | Per-test billing |
 | Concentra | Occupational health | Medical exams (~$798) | Per-candidate |
-| Pepper & Associates | Psychological testing | Psych evals (~$230) | Per-candidate |
+| Pepper Psychological Services | Psychological testing | Psych evals (~$230) | Per-candidate |
 | Constant Contact | Email marketing | Newsletter distribution | Subscription service |
 | University Gateway Ctr | Venue rental | Civil Service Exam site | Per-event booking |
 
@@ -2567,6 +2919,7 @@ Seven-step firefighter hiring process under TX Local Government Code Chapter 143
 | After the Fire | dentonfire.github.io/After-the-Fire/ | Fire victim recovery resources |
 | Extra Points | dentonfire.github.io/Extra-Points/ | Civil Service preference point submission |
 | Recruiting and Community Answers | dentonfire.github.io/Answers/ | Public FAQ; out-of-office auto-reply link |
+| Candidate Next Steps | dentonfire.github.io/Hiring-Instructions/ | Hiring instructions for candidates (9.2.1) |
 
 ## B.2 Water Shutoff System Architecture
 
@@ -2644,6 +2997,9 @@ This directory includes key internal and external contacts for CRR and Recruitme
 | Capt. Ward Morton | Background investigator; PHS verification | Outlook / in-person |
 | Stacy Fruge | Laserfiche file organization for candidate records | Outlook / in-person |
 | Colton Smith (Business Information Analyst) | Builds the yearly exam registration form and sheet in Smartsheet | Outlook / in-person |
+| Captain Kevin Tye | Explorer Post 1291 Advisor | kevin.tye@cityofdenton.com, (940) 349-8105 |
+| Kevina Pollion (HR Talent Acquisition Partner) | Offered to help with the hiring process | Outlook |
+| Exam proctor team | See 9.1.2 | Outlook / in-person |
 
 ## D.2 External Partners
 
@@ -2653,13 +3009,13 @@ This directory includes key internal and external contacts for CRR and Recruitme
 | TWU | Career Services | Recruiting events |
 | LaGrone Academy | Program coordinator | Firefighter training program (+1 preference point) |
 | NCTC / Weatherford | Fire academy contacts | Academy visits for recruiting |
-| Scouting America | Regional council | Explorer/Scout program registration |
+| Scouting America, Longhorn Council | Max Duvall, District Executive, 817-231-8571 | Explorer Post 1291 renewal (see 11.2) |
 | City Building Safety | 940-349-8600 | After the Fire coordination, permits |
 | FPSI | Account representative | Civil Service Exam materials and scoring |
 | Nova (DFR/UAS) | Program coordination | UAS/DFR program development |
-| Converus (VerifEYE) | Account representative | Credibility assessment platform, test configuration |
+| Converus (VerifEYE) | Paige Chipman, Customer Success Manager (pchipman@converus.com; confirm she is still the contact) | Credibility assessment platform, test configuration |
 | Concentra | Occupational health | Pre-employment medical exams (~$798) |
-| Pepper & Associates | Psychological testing | Pre-employment psych evals (~$230) |
+| Pepper Psychological Services | Psychological testing | Pre-employment psych evals (~$230) |
 
 # **Appendix E: Document Version History**
 
@@ -2671,6 +3027,7 @@ This manual is a living document that should be updated as programs evolve, syst
 | 0.2 | Mar 2026 | Hunter Lott | Ch 9.5 PAT expanded (FY 25-26 results, events, staffing, admin checklist). App G restructured as Vendor Reference Guide. New App H (CRR Annual Calendar) and App I (Recruiting Annual Calendar) added. Migrated from .docx to GitHub Pages static site. |
 | 0.3 | Oct 2026 | Hunter Lott | manual.md committed as the single source and build_site.py rewritten to read it. Added 6.4 Ready to Serve content calendar, 12.5 Checkbook Maintenance, 12.2 FY 25-26 year-end status, 13.5 CRR Dashboard Slides, 9.8.1 Onboarding, 8.2 Standing Answers, and a rewritten 11.7 DFR/UAS. Frontline Report calendar replaces the three older calendars. Corrected certification, age, cost, and subscriber figures. PAT candidate names and the purge password removed from the public pages. Dash and formatting cleanup. Added full-text site search (header search box, Search page, in-page match highlighting). |
 | 0.4 | Nov 2026 | Hunter Lott | Added 9.1.1 Exam Registration Form and Public Page Updates (registration moved from NEOGOV to a yearly Smartsheet form; Careers page and FAQ updated twice a year) and 9.7.1 Conditional Offer Procedure. Rewrote 10.5 Ride-Along Program from Policy 331. Expanded 8.2 Standing Answers (no-cert path, lateral entry, volunteers, patches, event form, job posting) and corrected salary. Extra points now submitted through the Extra Points page. Added the public Answers site (10.2, 7.1, 16.2, B.1) and the Public Event Request Form rule (5.2). Explorer reply and age/residency note (11.2). |
+| 0.5 | Dec 2026 | Hunter Lott | Hiring cycle walkthrough captured from Captain Lott's December 1, 2026 dictation and checked against the Meet and Confer Agreement and Local Rules: new 9.1.2 to 9.1.8 (exam staffing and proctor team, January checklist, exam day procedure and rules, exam slideshow, on-site grading and follow-on table, overflow site, venue and parking), 9.2.1 Candidate Next Steps page (now generic, no dates), 9.2.2 Laserfiche candidate folders, 9.4.4 typical funnel and order of steps, Practice PAT detail and 9.5.8 quartermaster and uniform sizing, rewritten 9.6 interview logistics and Oral Interview Board rules, 9.7 commission list vs. eligibility list, open positions tracking, Outlook fallback for locked NEOGOV candidates, January 2027 reference values, and 9.7.2 certification and employment check. 11.2 Explorer Post 1291 rewritten (contacts, meetings, training, fees, the 2026-2027 no-lapse renewal rules, online registration settings). New 12.6 CRR Equipment and Assets. Starting salary corrected to $89,481.60 (FY 26-27 pay plan). Appendix I: removed the false "76 registered" figure, replaced "academy" with appointment, added I.5 FY 26-27 planned timeline. Pepper vendor name corrected; Converus contact added. |
 
 ## Review Schedule
 
@@ -2799,7 +3156,7 @@ This appendix provides a consolidated reference for all external vendors, platfo
 | FPSI (Fire & Police Selection) | Civil Service Exam | Written exam development, scoring, ranking | Per-exam contract | Invoiced per exam cycle |
 | Converus (VerifEYE) | Credibility Assessment | Eye-tracking polygraph replacement (V4R) | Subscription | Annual subscription |
 | Concentra | Occupational Health | Pre-employment medical exams | Per-candidate | ~$798/candidate (320100.7726) |
-| Pepper & Associates | Psychological Testing | Pre-employment psych evaluations | Per-candidate | ~$230/candidate (320100.7726) |
+| Pepper Psychological Services | Psychological Testing | Pre-employment psych evaluations | Per-candidate | ~$230/candidate (320100.7726) |
 | Constant Contact | Email Marketing | CRR + Recruiting newsletters | Monthly subscription | Paid via P-Card |
 | Subtext | Text Messaging | Community/candidate text outreach | Monthly subscription | Paid via P-Card |
 | DroneSense | UAS Operations | Drone fleet management and reporting | Subscription | Department account |
@@ -2815,6 +3172,8 @@ VerifEYE is an eye-tracking based credibility assessment that replaced tradition
 - **Delivery:** Solo Mode (candidate completes remotely on mobile device) or Proctored (in-person)
 - **Dashboard:** Converus admin portal: generates test links, displays results
 - **MFA:** Microsoft Authenticator on CRR Officer work phone
+- **Vendor contact:** Paige Chipman, Customer Success Manager, pchipman@converus.com (confirm each cycle)
+- **FY 25-26 cost:** $2,728.55 (55 units at $49.61)
 
 ### Test Types
 
@@ -2885,22 +3244,22 @@ Concentra provides occupational health services for conditional hires:
 
 **Location:** Denton area Concentra clinic
 
-**Scheduling:** CRR Officer schedules appointments after conditional letter of employment
+**Scheduling:** after the conditional letter, the CRR Officer emails the vendor with the candidates copied, and each candidate schedules directly
 
 **Contact:** Brooke Fowler, Associate Director of Operations, brofowler@concentra.com, 817-882-8700. Invoices go to Accounts Payable/Purchasing.
 
-## G.5 Pepper & Associates: Psychological Evaluation
+## G.5 Pepper Psychological Services: Psychological Evaluation
 
-Pepper & Associates provides pre-employment psychological evaluations:
+Pepper Psychological Services provides pre-employment psychological evaluations:
 
 - NFPA 1582 psychological screening
 - Candidate assessment report provided to CRR Officer
 
 **Cost:** ~$230 per candidate in FY 25-26 (charged to 320100.7726)
 
-**Scheduling:** CRR Officer schedules after conditional letter of employment, typically same week as medical
+**Scheduling:** after the conditional letter, the CRR Officer emails the vendor with the candidates copied, and each candidate schedules directly
 
-**Contact:** Misti Cowley, Pepper Psychological Services, misti@pepperpsychservices.com. Same-day scheduling has been possible.
+**Contact:** Misti Cowley, misti@pepperpsychservices.com. Pepper Psychological Services, PLLC, 1112 E. Copeland Rd., Suite 560, Arlington, TX 76011. Same-day scheduling has been possible.
 
 ## G.6 Constant Contact: Newsletter Platform
 
@@ -3077,13 +3436,13 @@ These activities happen continuously regardless of whether a hiring cycle is act
 
 ## I.2 Hiring Cycle Timeline
 
-The following timeline describes the typical sequence of a firefighter hiring cycle from initiation to academy start date. Phases are listed in order with approximate timeframes. Adjust based on candidate volume and department needs.
+The following timeline describes the typical sequence of a firefighter hiring cycle from initiation to appointment. Phases are listed in order with approximate timeframes. Adjust based on candidate volume and department needs.
 
 ### Phase 1: Pre-Cycle Planning (8-12 weeks before exam)
 
 | Week | Activity | Owner | Key Details |
 |---|---|---|---|
-| -12 to -10 | Confirm hiring need | Chief Hedges | Number of positions, target academy date |
+| -12 to -10 | Confirm hiring need | Chief Hedges | Number of positions, target appointment date |
 | -10 to -8 | NEOGOV job posting | CRR Officer + HR | Draft posting, set application window, confirm requirements |
 | -10 | Registration form and web pages | CRR Officer + DFD data analyst | New Smartsheet form and sheet for the exam year; deadline matches the POA; send opening wording to web team (9.1.1) |
 | -8 | FPSI exam coordination | CRR Officer | Order exam materials, confirm exam date with FPSI and Civil Service Commission |
@@ -3101,13 +3460,13 @@ The following timeline describes the typical sequence of a firefighter hiring cy
 | Eligibility list | CRR Officer | Generate ranked list, apply tie-breaking criteria, distribute to Chief and Civil Service Commission. |
 | Candidate notification | CRR Officer | Notify all candidates of results. Pass candidates move to PHS. |
 
-**FY 25-26 Reference:** Exam held January 10, 2026. 76 candidates registered, 40 passed.
+**FY 25-26 Reference:** Exam held January 10, 2026. A typical year brings 200+ test takers; the FY 25-26 registration and pass counts are in 2026_DFD_Civil_Service_Test_Registration_FINAL.xlsx. 40 candidates went to the PAT.
 
 ### Phase 3: Personal History Statement (PHS) + VerifEYE (4-8 weeks)
 
 | Week | Activity | Owner | Key Details |
 |---|---|---|---|
-| 1 | PHS distribution | CRR Officer | Distribute PHS packet via NEOGOV. Set deadline (typically 2-3 weeks). |
+| 1 | PHS distribution | CRR Officer | Distribute PHS packet via NEOGOV. Deadline: 5:00 p.m. on the Friday two weeks after the exam. |
 | 1-3 | PHS collection and review | CRR Officer | Collect completed PHS packets. Review for completeness and red flags. |
 | 2-4 | Pre-Test Questionnaire | CRR Officer | Distribute DFD Pre-Test Questionnaire. Review responses for VerifEYE test type determination. |
 | 2-6 | VerifEYE processing | CRR Officer | Generate test links via Converus dashboard. Process candidates sequentially. See Appendix G.2 and VerifEYE Processing Guide. |
@@ -3163,7 +3522,7 @@ The following timeline describes the typical sequence of a firefighter hiring cy
 | Date | Milestone |
 |---|---|
 | Oct-Dec 2025 | Recruiting push: newsletters, career fairs, NEOGOV posting |
-| Jan 10, 2026 | Civil Service Exam (76 registered, 40 passed) |
+| Jan 10, 2026 | Civil Service Exam (counts in the FY 25-26 registration file; 40 went to the PAT) |
 | Jan 2026 | PHS distribution to top candidates |
 | Jan-Feb 2026 | VerifEYE processing, background investigations |
 | Feb 7, 2026 | Practice PAT (27/40 attended; rescheduled from Jan 31 due to weather) |
@@ -3173,6 +3532,21 @@ The following timeline describes the typical sequence of a firefighter hiring cy
 | Jun 8, 2026 | Four firefighters appointed |
 | Jun 15, 2026 | New Employee Orientation |
 
+
+## I.5 FY 26-27 Hiring Cycle Timeline (Planned)
+
+| Date | Milestone |
+|---|---|
+| Mon, Dec 28, 2026 | Exam registration closes |
+| First working day after Jan 1, 2027 | January checklist (9.1.3): confirm proctors and overtime, order lunch, reconfirm venues |
+| Sat, Jan 9, 2027, 10:00 a.m. | Civil Service Exam (staff 7:45 a.m., candidates 8:30 a.m.) |
+| Sat, Jan 16, 2027 | Practice PAT |
+| Fri, Jan 22, 2027, 5:00 p.m. | PHS due |
+| Sat, Jan 30, 2027 | Official PAT |
+| March 2027 (TBD) | Oral Interview Board and Chief's Interview (two or three days) |
+| After interviews | Eligibility list |
+| April or May 2027 (flexible) | Conditional letters, medical and psych, appointment (depends on vacancies and Training's indoctrination schedule) |
+
 ## I.4 Planning Notes
 
 - **Budget timing matters.** Medical and psych exams are the largest per-candidate costs. Ensure 320100.7726 has adequate funds before issuing conditional offers.
@@ -3180,4 +3554,4 @@ The following timeline describes the typical sequence of a firefighter hiring cy
 - **Weather contingency.** Always identify backup dates for PAT events. FY 25-26 Practice PAT was delayed one week due to ice.
 - **Communication is constant.** Candidates expect regular updates throughout the process. Use the Recruiting newsletter and individual emails to keep candidates informed at each stage transition.
 - **Diversity data** should be captured and tracked throughout the process for quarterly reporting and CPSE accreditation compliance.
-- **Eligibility list expiration.** Under Civil Service rules, the eligibility list remains valid for a defined period. Track expiration dates and plan subsequent hiring cycles accordingly.
+- **Eligibility list expiration.** The eligibility list remains in existence for one year after the written exam unless exhausted (Meet and Confer Art. 4, Sec. 7). Track expiration dates and plan subsequent hiring cycles accordingly.

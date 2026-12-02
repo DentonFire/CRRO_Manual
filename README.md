@@ -1,6 +1,6 @@
 # DFD CRR Officer Operations Manual
 
-**Version 0.3, October 2026**
+**Version 0.5, December 2026**
 
 Static site for the Denton Fire Department Community Risk Reduction Officer Operations Manual,
 published at https://dentonfire.github.io/CRRO_Manual/. 27 pages: a home page, 17 chapters, and 9 appendices (A through I).
