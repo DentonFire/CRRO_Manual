@@ -1053,12 +1053,12 @@ The exam falls on the second Saturday of January (FY 26-27: Saturday, January 9,
 
 **Check-in.** The two administrative staff check each candidate against the registration sheet (see 9.1.1). No registration by the deadline means no exam. At check-in each candidate receives a Scantron, one pencil, and a test booklet, then finds a seat. Before the start, proctors may answer general questions.
 
-**Rules (read aloud and shown on screen):**
+**Rules and prohibited items (read aloud and shown on screen):**
 
 - 100 questions, 2 hours 30 minutes.
 - No hats or caps, cell phones, bags, purses, backpacks, or scratch paper.
 - Do not open the test booklet until the clock starts.
-- Use the restroom before the exam. During the exam, raise a hand; a proctor escorts the candidate.
+- Use the restroom (bathroom) before the exam. During the exam, raise a hand; a proctor escorts the candidate.
 - Cheating, or any attempt at it, voids the exam. The test administrator removes the candidate and reports it to the Director of Civil Service (Local Rules Section D.6).
 
 **Fire Chief's welcome.** The Fire Chief gives a short welcome and encouragement before the start. The venue normally provides a mic and PA. If it does not, bring DFD's (see 12.6).
@@ -1070,7 +1070,9 @@ The exam falls on the second Saturday of January (FY 26-27: Saturday, January 9,
 3. If an overflow site is running, get the overflow lead on the phone or radio and count down together: "Five, four, three, two, one, play."
 4. Start the countdown. A 10:00 a.m. start ends at 12:30 p.m.
 
-### 9.1.5 Exam Day Slideshow
+### 9.1.5 Exam Day Slideshow (PowerPoint)
+
+The exam day PowerPoint deck runs the waiting loop and the exam countdown.
 
 **Location:** S drive > Fire > Community Risk Reduction > Hiring > [exam year] folder. Each cycle, review the deck and fix the date and time. Do not rebuild it.
 
@@ -1097,7 +1099,7 @@ After the exam, everyone who passed is ranked on the Commission List: written sc
 
 ### 9.1.7 Overflow Site Contingency (Never Used to Date)
 
-If the main room overflows, a second site runs the same exam with at least two experienced proctors.
+The backup venue, also called the overflow or remote testing site. If the main room overflows, a second site runs the same exam with at least two experienced proctors.
 
 - The overflow lead takes the second thumb drive and follows an exam day cheat sheet. [ACTION REQUIRED] The cheat sheet does not exist yet; build it as a short GitHub page (setup steps, slideshow steps, start sequence).
 - Both sites start at the same moment, coordinated by phone or radio using the start sequence in 9.1.4.
@@ -1573,7 +1575,11 @@ Candidates selected through the interview process receive a Conditional Letter o
 
 The CRR Officer generates conditional letters, notifies the medical and psych vendors, and tracks completion. The candidates schedule their own appointments with the vendor contacts (Appendix G.4 and G.5).
 
-**Two lists, two names.** The **Commission List** is everyone who passed the written exam, ranked by score plus military points. The **eligibility list** is set after interviews from final overall scores, and appointments are made from it in rank order (Meet and Confer Art. 4, Secs. 3(b) and 7). [ACTION REQUIRED] Confirm the notarization and public posting steps for the list sent to the Civil Service Commission, which is usually sent with a department email.
+### Commission List and Eligibility List
+
+The **Commission List** is everyone who passed the written exam, ranked by score plus military points. The **eligibility list** is set after interviews from final overall scores, and appointments are made from it in rank order (Meet and Confer Art. 4, Secs. 3(b) and 7). [ACTION REQUIRED] Confirm the notarization and public posting steps for the list sent to the Civil Service Commission, which is usually sent with a department email.
+
+### Hiring Gate and Open Positions
 
 **Hard gate:** to receive a conditional letter, a candidate must hold the required certifications (TCFP Firefighter plus DSHS EMT-Basic or Paramedic, or a DSHS Paramedic license per the posting). A candidate can make the eligibility list and still be unhireable if not certified when letters go out.
 
@@ -1635,7 +1641,7 @@ Billing: both are charged to 320100.7726 (Physicals/Psych). Concentra invoices g
 
 ### 9.7.2 Certification and Employment Check Before the Conditional Offer
 
-Run this for every selected candidate twice: before the Chief signs the conditional letters, and again the week of the appointment letter.
+Certification check (cert check) and employment history check. Run this for every selected candidate twice: before the Chief signs the conditional letters, and again the week of the appointment letter.
 
 **TCFP (fire certification and fire department employment)**
 
